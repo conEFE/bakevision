@@ -1,0 +1,7 @@
+# PyTorch con CUDA (instalar primero):
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu126
+ultralytics>=8.4
+imageio
+imageio-ffmpeg
+lap
+roboflow

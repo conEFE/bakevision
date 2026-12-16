@@ -1,0 +1,30 @@
+# entorno
+.venv/
+__pycache__/
+
+# dataset (se descarga con 1_descargar_dataset.py)
+data/
+
+# pesos base que Ultralytics descarga solo
+yolo11n.pt
+
+# entrenamiento: solo se versionan best.pt y las métricas
+runs/**
+!runs/
+!runs/detect/
+!runs/detect/runs/
+!runs/detect/runs/bakevision/
+!runs/detect/runs/bakevision/weights/
+!runs/detect/runs/bakevision/weights/best.pt
+!runs/detect/runs/bakevision/results.csv
+!runs/detect/runs/bakevision/results.png
+!runs/detect/runs/bakevision/confusion_matrix_normalized.png
+
+# videos de prueba y salidas (licencias de terceros / se regeneran)
+videos/
+salida_*.mp4
+demo_bakevision_estilizado.mp4
+5_demo_cinta_estilizada.py
+active_learning/
+registro_inspeccion.csv
+train.log
