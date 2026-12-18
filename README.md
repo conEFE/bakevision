@@ -5,7 +5,11 @@ Prototipo del caso **BakeVision** (Panificadora Trigo Sur S.A.), desarrollado pa
 en bandejas de pan que avanzan por una cinta; un **motor de reglas** emite una alerta prioritaria cuando
 aparecen demasiadas piezas quemadas seguidas, y cada detección queda registrada para trazabilidad.
 
-**Video demo:** [`demo_bakevision.mp4`](demo_bakevision.mp4)
+**Videos demo:**
+- [`demo_bakevision_terminal.mp4`](demo_bakevision_terminal.mp4) (~1 min): la cinta junto a la salida del programa en una terminal (logs de inspección, active learning, motor de reglas y alerta).
+- [`demo_bakevision.mp4`](demo_bakevision.mp4): versión con panel gráfico y resumen final.
+
+![terminal](docs/demo_terminal.jpg)
 
 | Producción normal | Alerta de sobrecocción |
 |---|---|
@@ -45,6 +49,7 @@ $env:ROBOFLOW_API_KEY = "tu_api_key"          # cuenta gratuita en roboflow.com
 .\.venv\Scripts\python 1_descargar_dataset.py  # -> data/bread
 .\.venv\Scripts\python 2_entrenar.py           # opcional: los pesos ya vienen en runs/.../best.pt
 .\.venv\Scripts\python 4_demo_cinta_simulada.py   # -> demo_bakevision.mp4
+.\.venv\Scripts\python 5_demo_terminal.py         # -> demo_bakevision_terminal.mp4
 .\.venv\Scripts\python 3_inferir_video.py --source tu_video.mp4   # cualquier video -> salida_tu_video.mp4
 ```
 
